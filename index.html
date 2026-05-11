@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      FastiQuran — Aplikasi Quran Gratis, Tanpa Iklan untuk Android, Windows &
+      Linux
+    </title>
+
+    <!-- ── SEO ── -->
+    <meta
+      name="description"
+      content="FastiQuran adalah aplikasi Quran gratis tanpa iklan untuk Android, Windows dan Linux. Baca, dengar, dan hafalkan Al-Quran tanpa gangguan — tanpa iklan, tanpa langganan, gratis selamanya."
+    />
+    <meta
+      name="keywords"
+      content="aplikasi Quran, Quran gratis, Quran tanpa iklan, aplikasi Quran Android, hafalan Quran, aplikasi Hifz, aplikasi Islam, FastiQuran"
+    />
+    <meta name="author" content="FlagoDNA Developer" />
+    <meta name="theme-color" content="#0d1117" />
+    <link rel="icon" type="image/png" href="./data/icons/fastiquran.png" />
+    <link
+      rel="canonical"
+      href="https://flagodna-developer.github.io/fastiquran/"
+    />
+
+    <!-- ── Open Graph ── -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://flagodna-developer.github.io/fastiquran/"
+    />
+    <meta
+      property="og:title"
+      content="FastiQuran — Aplikasi Quran Gratis Tanpa Iklan"
+    />
+    <meta
+      property="og:description"
+      content="Baca, dengar, dan hafalkan Al-Quran tanpa gangguan. Tanpa iklan. Tanpa langganan. Lintas platform: Android, Windows & Linux."
+    />
+    <meta
+      property="og:image"
+      content="https://flagodna-developer.github.io/fastiquran/screenshot/desktop.png"
+    />
+    <meta property="og:site_name" content="FastiQuran" />
+    <meta property="og:locale" content="id_ID" />
+
+    <!-- ── Twitter Card ── -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="FastiQuran — Aplikasi Quran Gratis Tanpa Iklan"
+    />
+    <meta
+      name="twitter:description"
+      content="Baca, dengar, dan hafalkan Al-Quran tanpa gangguan. Tanpa iklan. Tanpa langganan. Lintas platform."
+    />
+    <meta
+      name="twitter:image"
+      content="https://flagodna-developer.github.io/fastiquran/screenshot/desktop.png"
+    />
+
+    <!-- ── Schema.org ── -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "FastiQuran",
+        "operatingSystem": "Android, Windows, Linux",
+        "applicationCategory": "UtilitiesApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Aplikasi Quran gratis tanpa iklan untuk Android, Windows dan Linux.",
+        "author": { "@type": "Organization", "name": "FlagoDNA Developer" },
+        "url": "https://flagodna-developer.github.io/fastiquran/"
+      }
+    </script>
+
+    <link rel="stylesheet" href="./data/css/style.css" />
+  </head>
+  <body>
+    <!-- ════════════════════════════════════════
+     NAVIGASI
+════════════════════════════════════════ -->
+    <nav id="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="nav-logo" aria-label="Beranda FastiQuran">
+          <img
+            src="./data/icons/fastiquran.png"
+            alt="FastiQuran"
+            onerror="this.style.display='none'"
+          />
+          FastiQuran
+        </a>
+
+        <ul
+          class="nav-links"
+          id="navLinks"
+          role="navigation"
+          aria-label="Navigasi utama"
+        >
+          <li><a href="#features">Fitur</a></li>
+          <li><a href="#download">Unduh</a></li>
+          <li><a href="#changelog">Pembaruan</a></li>
+
+          <li>
+            <a href="./index-en.html">English</a>
+          </li>
+          <li><a href="#download" class="nav-cta">Dapatkan Aplikasi</a></li>
+        </ul>
+
+        <button
+          class="nav-hamburger"
+          id="hamburger"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ════════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+    <header class="hero" id="hero">
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div
+        class="container"
+        style="display: flex; flex-direction: column; align-items: center"
+      >
+        <p class="hero-arabic" aria-hidden="true">القرآن الكريم</p>
+
+        <span class="tag hero-eyebrow">v1.2.5 · Gratis Selamanya</span>
+
+        <h1 class="hero-title">
+          Aplikasi Quran Yang<br /><em>Pantas Anda Dapatkan</em>
+        </h1>
+
+        <p class="hero-sub">
+          Gratis. Tanpa iklan. Tanpa langganan. Tanpa pop-up. Hanya Anda dan
+          Al-Quran — di setiap perangkat yang Anda miliki, selamanya.
+        </p>
+
+        <div class="hero-badges" role="list">
+          <div class="hero-badge" role="listitem">
+            <span class="dot"></span> Tanpa Iklan, Selamanya
+          </div>
+          <div class="hero-badge" role="listitem">
+            <span class="dot"></span> 100% Gratis
+          </div>
+          <div class="hero-badge" role="listitem">
+            <span class="dot"></span> Lintas Platform
+          </div>
+          <div class="hero-badge" role="listitem">
+            <span class="dot"></span> Bisa Offline
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.flagodna.fastiquran"
+            class="btn-primary"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M3 20.5v-17c0-.8.9-1.3 1.6-.9l14 8.5c.7.4.7 1.4 0 1.8l-14 8.5c-.7.4-1.6-.1-1.6-.9z"
+              />
+            </svg>
+            Dapatkan di Google Play
+          </a>
+          <a href="#download" class="btn-secondary">
+            Semua Platform
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Gulir</span>
+        <div class="scroll-line"></div>
+      </div>
+    </header>
+
+    <!-- ════════════════════════════════════════
+     PLATFORM STRIP
+════════════════════════════════════════ -->
+    <div class="platforms" aria-label="Platform yang tersedia">
+      <div class="container platforms-inner">
+        <span class="platform-label">Tersedia di</span>
+        <a
+          href="https://play.google.com/store/apps/details?id=com.flagodna.fastiquran"
+          class="platform-pill active"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 20.5v-17c0-.8.9-1.3 1.6-.9l14 8.5c.7.4.7 1.4 0 1.8l-14 8.5c-.7.4-1.6-.1-1.6-.9z"
+            />
+          </svg>
+          Android
+        </a>
+        <div class="platform-divider" aria-hidden="true"></div>
+        <a
+          href="https://flagodna-developer.github.io/fastiquran/download/windows"
+          class="platform-pill"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M3 12V6.75l6-1.32V12H3zm0 1h6v6.57l-6-1.32V13zm7 0h11v8l-11-1.75V13zm0-1V3l11-1.75V12H10z"
+            />
+          </svg>
+          Windows
+        </a>
+        <div class="platform-divider" aria-hidden="true"></div>
+        <a
+          href="https://flagodna-developer.github.io/fastiquran/download/linux"
+          class="platform-pill"
+          target="_blank"
+          rel="noopener"
+        >
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"
+            />
+          </svg>
+          Linux
+        </a>
+        <div class="platform-divider" aria-hidden="true"></div>
+        <span class="platform-pill" aria-label="macOS segera hadir">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"
+            />
+          </svg>
+          macOS
+          <span
+            style="font-size: 0.7rem; margin-left: 0.3rem; color: var(--muted)"
+            >(segera)</span
+          >
+        </span>
+        <div class="platform-divider" aria-hidden="true"></div>
+        <span class="platform-pill" aria-label="iOS segera hadir">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path
+              d="M17 2H7C5.9 2 5 2.9 5 4v16c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-5 18c-.83 0-1.5-.67-1.5-1.5S11.17 17 12 17s1.5.67 1.5 1.5S12.83 20 12 20zm5-4H7V4h10v12z"
+            />
+          </svg>
+          iOS
+          <span
+            style="font-size: 0.7rem; margin-left: 0.3rem; color: var(--muted)"
+            >(segera)</span
+          >
+        </span>
+      </div>
+    </div>
+
+    <!-- ════════════════════════════════════════
+     MENGAPA FASTIQURAN
+════════════════════════════════════════ -->
+    <section class="why" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Mengapa FastiQuran?</span>
+          <h2 id="why-heading">Tanpa tipuan. Tanpa kompromi.</h2>
+          <p>
+            Kebanyakan aplikasi Quran memiliki tipuan. Iklan mengganggu di
+            tengah murottal. Paywall menyembunyikan fitur penting. FastiQuran
+            dibangun berbeda.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🚫</div>
+            <h3>Tanpa Iklan, Tanpa Langganan</h3>
+            <p>
+              Tanpa iklan. Tanpa pop-up. Tanpa tingkatan premium. Setiap fitur
+              terbuka untuk setiap Muslim — sepenuhnya gratis, selamanya.
+            </p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">⚡</div>
+            <h3>Cepat & Ringan</h3>
+            <p>
+              Dibuat agar cepat bahkan di perangkat Android lama. Tanpa bloat.
+              Buka instan. Scroll lancar di setiap surah.
+            </p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🔒</div>
+            <h3>Tanpa Akun. Tanpa Login. Tanpa Pelacakan.</h3>
+            <p>
+              Nol pengumpulan data. Tanpa analitik. Tanpa pendaftaran. Buka
+              aplikasi dan baca Al-Quran dengan privasi penuh. Data Anda tetap
+              milik Anda.
+            </p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">📖</div>
+            <h3>4+ Terjemahan Tersedia</h3>
+            <p>
+              Baca dalam bahasa Inggris, Indonesia, Indonesia 1990 (Depag RI),
+              dan Tafsir Jalalayn. Semua terjemahan sudah termasuk — tanpa
+              unduhan atau pembelian tambahan.
+            </p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🎨</div>
+            <h3>Dapat Disesuaikan Sepenuhnya</h3>
+            <p>
+              Mode gelap, mode terang, tema kustom, font Arab yang bisa diatur,
+              perataan teks, dan banyak lagi. Buat Quran tampil sesuai keinginan
+              Anda.
+            </p>
+          </div>
+
+          <div class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">🧹</div>
+            <h3>Desain Bebas Gangguan</h3>
+            <p>
+              Antarmuka bersih yang dirancang untuk menjaga fokus Anda pada
+              Al-Quran — bukan pada banner notifikasi, promosi, atau upsell.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     FITUR
+════════════════════════════════════════ -->
+    <section class="features" id="features" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Fitur</span>
+          <h2 id="features-heading">
+            Semua yang Anda butuhkan untuk terhubung dengan Al-Quran
+          </h2>
+        </div>
+
+        <div class="features-grid">
+          <!-- large -->
+          <div class="feat-card large reveal">
+            <div class="feat-visual" aria-hidden="true">🎧</div>
+            <div>
+              <h3>Murottal Audio</h3>
+              <p>
+                Dengarkan qari dunia, jeda di tengah ayat, ulangi satu ayat, dan
+                atur timer tidur — semuanya tanpa satu iklan pun mengganggu
+                pengalaman.
+              </p>
+              <div class="feat-chips">
+                <span class="feat-chip">Banyak Qari</span>
+                <span class="feat-chip">Ulang Ayat</span>
+                <span class="feat-chip">Timer Tidur</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- small -->
+          <div class="feat-card reveal">
+            <div class="feat-icon" aria-hidden="true">🧠</div>
+            <h3>Hafalan (Hifz)</h3>
+            <p>
+              Lacak progres hafalan Anda, jadwalkan murajaah dengan pengulangan
+              terjadwal, dan review lebih cerdas — tidak lebih sulit.
+            </p>
+          </div>
+
+          <!-- small -->
+          <div class="feat-card reveal">
+            <div class="feat-icon" aria-hidden="true">🔍</div>
+            <h3>Pencarian Kuat</h3>
+            <p>
+              Temukan surah, ayat, atau kata kunci apa pun secara instan — dalam
+              Arab, transliterasi, atau terjemahan Inggris.
+            </p>
+          </div>
+
+          <!-- large -->
+          <div
+            class="feat-card large reveal"
+            style="flex-direction: column; gap: 1rem"
+          >
+            <div
+              style="
+                display: flex;
+                gap: 1.25rem;
+                align-items: flex-start;
+                flex-wrap: wrap;
+              "
+            >
+              <div style="flex: 1; min-width: 200px">
+                <div class="feat-icon" aria-hidden="true">📚</div>
+                <h3>Tafsir & Terjemahan</h3>
+                <p>
+                  Terjemahan kata-per-kata dengan tafsir terintegrasi sehingga
+                  Anda memahami setiap ayat secara mendalam, tidak hanya
+                  membacanya.
+                </p>
+              </div>
+              <div style="flex: 1; min-width: 200px">
+                <div class="feat-icon" aria-hidden="true">🎨</div>
+                <h3>20+ Tema & Font</h3>
+                <p>
+                  Pilih kenyamanan membaca Anda dengan font Arab kustom,
+                  pengaturan perataan teks, dan lebih dari 20 tema warna kurasi.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- small -->
+          <div class="feat-card reveal">
+            <div class="feat-icon" aria-hidden="true">🔖</div>
+            <h3>Penanda Pintar</h3>
+            <p>
+              Simpan ayat apa pun, lanjutkan persis di mana Anda berhenti, dan
+              sinkronkan di semua perangkat secara otomatis.
+            </p>
+          </div>
+
+          <!-- small -->
+          <div class="feat-card reveal">
+            <div class="feat-icon" aria-hidden="true">🧭</div>
+            <h3>Kompas Kiblat</h3>
+            <p>
+              Temukan arah Ka'ah yang tepat di mana pun Anda berada di dunia
+              dengan GPS presisi.
+            </p>
+          </div>
+
+          <!-- small -->
+          <div class="feat-card reveal">
+            <div class="feat-icon" aria-hidden="true">📿</div>
+            <h3>Doa & Dzikir Harian</h3>
+            <p>
+              Akses koleksi kurasi doa dan dzikir otentik untuk setiap bagian
+              dari hari Anda.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     STATISTIK
+════════════════════════════════════════ -->
+    <section class="stats" aria-labelledby="stats-heading">
+      <div class="container">
+        <h2 id="stats-heading" class="sr-only">Statistik aplikasi</h2>
+        <div class="stats-inner reveal">
+          <div class="stat-item">
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Unduhan di Play Store</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">20+</div>
+            <div class="stat-label">Tema Kustom</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">3</div>
+            <div class="stat-label">Platform Didukung</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num">Rp0</div>
+            <div class="stat-label">Biaya. Selamanya.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     UNDUH
+════════════════════════════════════════ -->
+    <section class="download" id="download" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Unduh</span>
+          <h2 id="download-heading">Tersedia di platform Anda</h2>
+          <p>
+            Pilih perangkat Anda dan mulai perjalanan Quran tanpa gangguan Anda
+            hari ini.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <a
+            href="https://play.google.com/store/apps/details?id=com.flagodna.fastiquran"
+            class="dl-card reveal"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="dl-icon" aria-hidden="true">📱</div>
+            <h3>Android</h3>
+            <small>Android 7.0+</small>
+            <span class="dl-btn">
+              Google Play
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+              </svg>
+            </span>
+          </a>
+
+          <a
+            href="https://flagodna-developer.github.io/fastiquran/download/android"
+            class="dl-card reveal"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="dl-icon" aria-hidden="true">📦</div>
+            <h3>Android (APK)</h3>
+            <small>Android 5.0–7.1</small>
+            <span class="dl-btn">
+              Unduh APK
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"
+                />
+              </svg>
+            </span>
+          </a>
+
+          <a
+            href="https://flagodna-developer.github.io/fastiquran/download/windows"
+            class="dl-card reveal"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="dl-icon" aria-hidden="true">🖥️</div>
+            <h3>Windows</h3>
+            <small>Windows 10+</small>
+            <span class="dl-btn">
+              Unduh
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"
+                />
+              </svg>
+            </span>
+          </a>
+
+          <a
+            href="https://flagodna-developer.github.io/fastiquran/download/linux"
+            class="dl-card reveal"
+            target="_blank"
+            rel="noopener"
+          >
+            <div class="dl-icon" aria-hidden="true">🐧</div>
+            <h3>Linux</h3>
+            <small>Ubuntu 18.04+ · Snap</small>
+            <span class="dl-btn">
+              Unduh
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"
+                />
+              </svg>
+            </span>
+          </a>
+
+          <div class="dl-card coming reveal" aria-label="macOS segera hadir">
+            <div class="dl-icon" aria-hidden="true">🍎</div>
+            <h3>macOS</h3>
+            <small>macOS 10.15+</small>
+            <span class="badge-soon">Segera Hadir</span>
+          </div>
+
+          <div class="dl-card coming reveal" aria-label="iOS segera hadir">
+            <div class="dl-icon" aria-hidden="true">📲</div>
+            <h3>iOS</h3>
+            <small>iOS 12.0+</small>
+            <span class="badge-soon">Segera Hadir</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     AYAT QURAN
+════════════════════════════════════════ -->
+    <section class="ayah-section" aria-label="Ayat Al-Quran">
+      <div class="container">
+        <div class="ayah-rule" aria-hidden="true"></div>
+        <blockquote>
+          <p class="ayah-arabic">
+            وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ فَهَلْ مِن مُّدَّكِرٍ
+          </p>
+          <p class="ayah-translation">
+            "Dan sungguh, telah Kami mudahkan Al-Quran untuk pelajaran, maka
+            adakah orang yang mau mengambil pelajaran?"
+          </p>
+          <footer class="ayah-ref">— Al-Qamar 54:17</footer>
+        </blockquote>
+        <div class="ayah-rule" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     PEMBARUAN
+════════════════════════════════════════ -->
+    <section
+      class="changelog"
+      id="changelog"
+      aria-labelledby="changelog-heading"
+    >
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag">Pembaruan</span>
+          <h2 id="changelog-heading">Apa yang baru</h2>
+        </div>
+
+        <div class="changelog-list">
+          <div class="cl-item reveal">
+            <div class="cl-version" aria-label="Versi 1.2.5">v1.2.5</div>
+            <div class="cl-content">
+              <h4>Logo Baru & Perataan Teks</h4>
+              <ul>
+                <li>Memperbarui Logo Aplikasi untuk tampilan modern</li>
+                <li>
+                  Pengaturan Perataan Teks baru untuk Quran & Terjemahan (Kiri,
+                  Kanan, Tengah, Rata kiri-kanan)
+                </li>
+                <li>Perbaikan: interaksi ketuk ayat Quran</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cl-item reveal">
+            <div class="cl-version" aria-label="Versi 1.2.3">v1.2.3</div>
+            <div class="cl-content">
+              <h4>Penyempurnaan UI</h4>
+              <ul>
+                <li>Peningkatan UI aplikasi mobile di semua layar</li>
+                <li>
+                  Memperbaiki status halaman pencarian saat dibuka kembali
+                </li>
+                <li>Tema default baru: Dell Genoa</li>
+              </ul>
+            </div>
+          </div>
+          <div class="cl-item reveal">
+            <div class="cl-version" aria-label="Versi 1.0.0">v1.0</div>
+            <div class="cl-content">
+              <h4>Peluncuran Awal — Juli 2025</h4>
+              <ul>
+                <li>Pembaca Quran lengkap dengan teks Arab</li>
+                <li>Murottal audio, penanda, dan pencarian dasar</li>
+                <li>Dukungan Android, Windows & Linux</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+    <footer>
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">FastiQuran</div>
+            <p>
+              Aplikasi Quran gratis tanpa iklan yang dibuat dengan cinta untuk
+              Umat Muslim global. Baca, dengar, dan hafalkan — tanpa gangguan,
+              tanpa biaya.
+            </p>
+          </div>
+          <div class="footer-links" aria-label="Navigasi footer">
+            <div class="footer-col">
+              <h4>Aplikasi</h4>
+              <a href="#features">Fitur</a>
+              <a href="#download">Unduh</a>
+              <a href="#changelog">Pembaruan</a>
+            </div>
+            <div class="footer-col">
+              <h4>Tautan</h4>
+              <a
+                href="https://github.com/Flagodna-Developer/fastiquran"
+                target="_blank"
+                rel="noopener"
+                >GitHub</a
+              >
+              <a
+                href="https://play.google.com/store/apps/details?id=com.flagodna.fastiquran"
+                target="_blank"
+                rel="noopener"
+                >Google Play</a
+              >
+              <a
+                href="https://snapcraft.io/fastiquran"
+                target="_blank"
+                rel="noopener"
+                >Snap Store</a
+              >
+            </div>
+            <div class="footer-col">
+              <h4>Dukungan</h4>
+              <a href="mailto:flagodna.com@gmail.com">Email Kami</a>
+              <a
+                href="https://github.com/Flagodna-Developer/fastiquran/issues"
+                target="_blank"
+                rel="noopener"
+                >Laporan Bug</a
+              >
+              <a
+                href="https://github.com/Flagodna-Developer/fastiquran/blob/main/CONTRIBUTING.md"
+                target="_blank"
+                rel="noopener"
+                >Berkontribusi</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 FlagoDNA Developer · Lisensi GPLv3</span>
+          <span
+            >Dibuat dengan
+            <span class="footer-heart" aria-label="cinta">♥</span> untuk Umat
+            Muslim</span
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+  <!-- ════════════════════════════════════════
+     SCRIPT
+════════════════════════════════════════ -->
+  <script>
+    /* nav scroll */
+    const navbar = document.getElementById("navbar");
+    window.addEventListener(
+      "scroll",
+      () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 40);
+      },
+      { passive: true }
+    );
+
+    /* hamburger */
+    const hamburger = document.getElementById("hamburger");
+    const navLinks = document.getElementById("navLinks");
+    hamburger.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      hamburger.setAttribute("aria-expanded", open);
+    });
+    navLinks.querySelectorAll("a").forEach((a) => {
+      a.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        hamburger.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    /* scroll reveal */
+    const reveals = document.querySelectorAll(".reveal");
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e, i) => {
+          if (e.isIntersecting) {
+            e.target.style.transitionDelay = `${(i % 4) * 80}ms`;
+            e.target.classList.add("visible");
+            io.unobserve(e.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    reveals.forEach((el) => io.observe(el));
+  </script>
+</html>
